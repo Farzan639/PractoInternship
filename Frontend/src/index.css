@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-gray-100;
+}
+
+/* Added small helper */
+.app-container{min-height:100vh}
